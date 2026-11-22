@@ -52,7 +52,7 @@ public static function server(
 ): SocketServerInterface;
 ```
 
-The factory does not bind, listen or connect. It returns a configured-but-passive instance — the caller decides when to drive the lifecycle. See [[Server Lifecycle]] and [[Client Lifecycle]].
+The factory does not bind, listen or connect. It returns a configured-but-passive instance — the caller decides when to drive the lifecycle. See [Server Lifecycle](Server-Lifecycle) and [Client Lifecycle](Client-Lifecycle).
 
 ## Servers
 
@@ -107,7 +107,7 @@ final class ServerConnection implements SocketConnectionInterface
 }
 ```
 
-This split keeps the per-connection object honest about its scope. Tests can replace the channel with a fake to exercise broadcasting / id mapping in isolation — see [[Testing Strategy]].
+This split keeps the per-connection object honest about its scope. Tests can replace the channel with a fake to exercise broadcasting / id mapping in isolation — see [Testing Strategy](Testing-Strategy).
 
 ## Channels (Strategy)
 
@@ -170,10 +170,10 @@ SocketExceptionInterface  (marker)
 └─ SocketInvalidArgumentException   (extends \InvalidArgumentException)
 ```
 
-See [[Exceptions]] for the full reference.
+See [Exceptions](Exceptions) for the full reference.
 
 ## Where to next
 
-- **[[Server Lifecycle]]** — the public method contract per state.
-- **[[Connection and Channel]]** — the per-accepted-client object and its strategy.
-- **[[Event Loop Integration]]** — how to plug `tick()` into an external loop.
+- **[Server Lifecycle](Server-Lifecycle)** — the public method contract per state.
+- **[Connection and Channel](Connection-and-Channel)** — the per-accepted-client object and its strategy.
+- **[Event Loop Integration](Event-Loop-Integration)** — how to plug `tick()` into an external loop.

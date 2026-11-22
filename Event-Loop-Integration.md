@@ -128,7 +128,7 @@ $tcp->close();
 $udp->close();
 ```
 
-If you have many servers and want them in the same `select()`, the cleanest path is a custom outer loop that pulls the underlying handles from `getSocket()` and runs a single `socket_select` / `stream_select` itself, then dispatches via per-server `tick(waitSeconds: 0.0)` calls. The package does not ship a multiplexer — see [[Recipe Custom Channel]] for the shape such an extension takes.
+If you have many servers and want them in the same `select()`, the cleanest path is a custom outer loop that pulls the underlying handles from `getSocket()` and runs a single `socket_select` / `stream_select` itself, then dispatches via per-server `tick(waitSeconds: 0.0)` calls. The package does not ship a multiplexer — see [Recipe Custom Channel](Recipe-Custom-Channel) for the shape such an extension takes.
 
 ## Testing with `tick()`
 
@@ -154,9 +154,9 @@ $server->tick(function ($srv, $conn) use (&$received) {
 self::assertSame('ping', $received);
 ```
 
-No `pcntl_fork`, no threads, no flakiness. See [[Testing Strategy]] for the full set of patterns the package's own test suite uses.
+No `pcntl_fork`, no threads, no flakiness. See [Testing Strategy](Testing-Strategy) for the full set of patterns the package's own test suite uses.
 
 ## See also
 
-- **[[Server Lifecycle]]** — what state `listen` / `stop` / `close` actually mutate.
-- **[[Testing Strategy]]** — the package's own use of `tick()` in tests.
+- **[Server Lifecycle](Server-Lifecycle)** — what state `listen` / `stop` / `close` actually mutate.
+- **[Testing Strategy](Testing-Strategy)** — the package's own use of `tick()` in tests.

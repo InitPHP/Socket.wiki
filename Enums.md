@@ -1,6 +1,6 @@
 # Enums
 
-The package replaces every magic integer / string flag with a PHP 8.1 enum. Three enums live under `InitPHP\Socket\Enum`.
+The package replaces every magic integer / string flag with a PHP enum. Three enums live under `InitPHP\Socket\Enum`.
 
 ## `Transport`
 
@@ -135,6 +135,6 @@ The `AbstractStreamServer::crypto()` and `AbstractStreamClient::crypto()` setter
 
 ## See also
 
-- **[[Transport TLS]]** — when to call `crypto()`.
-- **[[SSL Context Options]]** — the `option()` keys that work with these enums.
-- **[[API Reference]]** — full surface in one page.
+- **[Transport TLS](Transport-TLS)** — when to call `crypto()`.
+- **[SSL Context Options](SSL-Context-Options)** — the `option()` keys that work with these enums.
+- **[API Reference](API-Reference)** — full surface in one page.

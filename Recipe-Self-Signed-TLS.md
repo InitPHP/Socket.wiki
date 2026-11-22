@@ -30,7 +30,7 @@ php mint-cert.php
 
 You now have a single PEM file containing both the certificate and its private key. The server points its `local_cert` option at this file.
 
-For a shell-based alternative, `openssl req -x509 …` from the [[Transport TLS]] page produces the same shape.
+For a shell-based alternative, `openssl req -x509 …` from the [Transport TLS](Transport-TLS) page produces the same shape.
 
 ## A complete TLS round-trip (forked)
 
@@ -112,8 +112,8 @@ server received: hello tls
 
 If your environment does not have `ext-pcntl` (Windows, shared hosting, …) you can still drive the same client/server in tests using the package's `tick()` API. The TLS handshake itself still needs concurrency, so for unit-level coverage you typically:
 
-- Use a plain `tcp://` socket pair to test the abstract stream client's I/O paths (see [[Testing Strategy]]).
-- Use [[Recipe Custom Channel]] to plug an in-memory channel in place of the real network.
+- Use a plain `tcp://` socket pair to test the abstract stream client's I/O paths (see [Testing Strategy](Testing-Strategy)).
+- Use [Recipe Custom Channel](Recipe-Custom-Channel) to plug an in-memory channel in place of the real network.
 
 ## Verifying a real CA instead
 
@@ -134,6 +134,6 @@ $client = Socket::client(Transport::TLS, 'private-api.example.com', 443)
 
 ## See also
 
-- **[[Transport TLS]]** — protocol-level reference, handshake notes.
-- **[[SSL Context Options]]** — every key `option()` accepts.
-- **[[Testing Strategy]]** — how the package's own test suite drives TLS deterministically.
+- **[Transport TLS](Transport-TLS)** — protocol-level reference, handshake notes.
+- **[SSL Context Options](SSL-Context-Options)** — every key `option()` accepts.
+- **[Testing Strategy](Testing-Strategy)** — how the package's own test suite drives TLS deterministically.

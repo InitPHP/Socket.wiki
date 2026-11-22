@@ -74,7 +74,7 @@ $events = $server->tick(callback, waitSeconds: 0.0);
 - Accepts at most one pending client and services every readable existing connection.
 - Returns the number of events handled (0 if no readiness was detected).
 
-`tick()` is the integration seam for [[Event Loop Integration]] and for [deterministic tests](Testing-Strategy).
+`tick()` is the integration seam for [Event Loop Integration](Event-Loop-Integration) and for [deterministic tests](Testing-Strategy).
 
 ### What happens per readable resource
 
@@ -123,7 +123,7 @@ $server->live(function ($srv, $conn) {
 });
 ```
 
-See [[Recipe Chat Server]] for the complete walk-through.
+See [Recipe Chat Server](Recipe-Chat-Server) for the complete walk-through.
 
 ## Method matrix
 
@@ -143,6 +143,6 @@ See [[Recipe Chat Server]] for the complete walk-through.
 
 ## See also
 
-- **[[Client Lifecycle]]** — the symmetric model for the connect side.
-- **[[Event Loop Integration]]** — drive `tick()` from your own scheduler.
-- **[[Transport TCP]]** / **[[Transport UDP]]** / **[[Transport TLS]]** / **[[Transport SSL]]** — transport-specific quirks of `listen()`.
+- **[Client Lifecycle](Client-Lifecycle)** — the symmetric model for the connect side.
+- **[Event Loop Integration](Event-Loop-Integration)** — drive `tick()` from your own scheduler.
+- **[Transport TCP](Transport-TCP)** / **[Transport UDP](Transport-UDP)** / **[Transport TLS](Transport-TLS)** / **[Transport SSL](Transport-SSL)** — transport-specific quirks of `listen()`.

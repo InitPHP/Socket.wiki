@@ -83,7 +83,7 @@ interface ChannelInterface
 }
 ```
 
-`ChannelInterface` is the seam if you ever need to add a new transport — see [[Recipe Custom Channel]] for a worked example.
+`ChannelInterface` is the seam if you ever need to add a new transport — see [Recipe Custom Channel](Recipe-Custom-Channel) for a worked example.
 
 ## The three built-in channels
 
@@ -142,10 +142,10 @@ rewind($stream);
 echo fread($stream, 1024);   // hello\n
 ```
 
-This pattern is exactly how the package's own [[Testing Strategy]] exercises the abstract server logic without binding any real ports.
+This pattern is exactly how the package's own [Testing Strategy](Testing-Strategy) exercises the abstract server logic without binding any real ports.
 
 ## See also
 
-- **[[Architecture]]** — where connections and channels sit in the layered model.
-- **[[Recipe Custom Channel]]** — implementing `ChannelInterface` from scratch.
-- **[[Testing Strategy]]** — using fake channels in tests.
+- **[Architecture](Architecture)** — where connections and channels sit in the layered model.
+- **[Recipe Custom Channel](Recipe-Custom-Channel)** — implementing `ChannelInterface` from scratch.
+- **[Testing Strategy](Testing-Strategy)** — using fake channels in tests.

@@ -1,6 +1,6 @@
 # Transport — SSL
 
-The `ssl://` scheme variant of [[Transport TLS]]. Functionally identical class layout; the only difference is the URL scheme passed to `stream_socket_server` / `stream_socket_client`, which affects PHP's default cipher negotiation.
+The `ssl://` scheme variant of [Transport TLS](Transport-TLS). Functionally identical class layout; the only difference is the URL scheme passed to `stream_socket_server` / `stream_socket_client`, which affects PHP's default cipher negotiation.
 
 ## When to choose `SSL` over `TLS`
 
@@ -28,7 +28,7 @@ $server->live(function ($srv, $conn) {
 });
 ```
 
-Every configuration knob, lifecycle method and exception type is identical to [[Transport TLS]] — read that page for the full reference.
+Every configuration knob, lifecycle method and exception type is identical to [Transport TLS](Transport-TLS) — read that page for the full reference.
 
 ## Client
 
@@ -64,7 +64,7 @@ For server-side, set the context option before `listen()`:
 $server->crypto(CryptoMethod::TLSv1_2);
 ```
 
-See [[Enums]] for every `CryptoMethod` case and how it maps to PHP's `STREAM_CRYPTO_METHOD_*` constants.
+See [Enums](Enums) for every `CryptoMethod` case and how it maps to PHP's `STREAM_CRYPTO_METHOD_*` constants.
 
 ## Why is the class still here?
 
@@ -72,6 +72,6 @@ The interface symmetry is worth more than the deduplication. Code that selects a
 
 ## See also
 
-- **[[Transport TLS]]** — the canonical reference. Everything there applies to SSL.
-- **[[SSL Context Options]]** — every key `option()` accepts.
-- **[[Recipe SMTP Client]]** — a runnable example using `Transport::SSL` against port 465.
+- **[Transport TLS](Transport-TLS)** — the canonical reference. Everything there applies to SSL.
+- **[SSL Context Options](SSL-Context-Options)** — every key `option()` accepts.
+- **[Recipe SMTP Client](Recipe-SMTP-Client)** — a runnable example using `Transport::SSL` against port 465.

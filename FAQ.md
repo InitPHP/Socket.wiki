@@ -20,7 +20,7 @@ while ($running) {
 }
 ```
 
-See [[Event Loop Integration]] for patterns.
+See [Event Loop Integration](Event-Loop-Integration) for patterns.
 
 ## Why does `tick()` exist on top of `live()`?
 
@@ -45,7 +45,7 @@ $server->close();
 
 ## Why does my server only accept one client?
 
-You almost certainly hit the 1.x bug. 2.x's `live()` accepts many clients in a non-blocking loop. If you upgraded, double-check you replaced `connection()` with `listen()` and that you're not calling `socket_accept` yourself — see the [[Migration Guide]].
+You almost certainly hit the 1.x bug. 2.x's `live()` accepts many clients in a non-blocking loop. If you upgraded, double-check you replaced `connection()` with `listen()` and that you're not calling `socket_accept` yourself — see the [Migration Guide](Migration-Guide).
 
 If you're already on 2.x and seeing one-accept-only behaviour, please [file an issue](https://github.com/InitPHP/Socket/issues).
 
@@ -91,19 +91,19 @@ Three common reasons:
 
 1. **The listening stream was set non-blocking** (1.x style). In 2.x the package keeps the listen socket blocking specifically so `stream_socket_accept` has time to finish the handshake.
 2. **The `timeout` constructor argument is too small.** The handshake takes one to a few hundred milliseconds; budget at least 1.0 second.
-3. **A certificate / hostname mismatch.** Set `verify_peer = false` temporarily to confirm; if it works, fix the trust configuration. See [[SSL Context Options]].
+3. **A certificate / hostname mismatch.** Set `verify_peer = false` temporarily to confirm; if it works, fix the trust configuration. See [SSL Context Options](SSL-Context-Options).
 
 ## Why does my UDP server keep clients that never spoke again?
 
-UDP has no kernel-level disconnect signal. The package keeps the channel until you `close()` it explicitly. Track `lastSeen` per peer and evict on TTL — example in [[Transport UDP]].
+UDP has no kernel-level disconnect signal. The package keeps the channel until you `close()` it explicitly. Track `lastSeen` per peer and evict on TTL — example in [Transport UDP](Transport-UDP).
 
 ## Can I use this with ReactPHP / Amp / Swoole?
 
-Yes — drive `tick()` from their loop. `tick($cb, waitSeconds: 0.0)` is non-blocking and returns immediately; you yield back to the host loop and pick up next iteration. The package does not integrate with any of these natively, but the seam is intentional. See [[Event Loop Integration]].
+Yes — drive `tick()` from their loop. `tick($cb, waitSeconds: 0.0)` is non-blocking and returns immediately; you yield back to the host loop and pick up next iteration. The package does not integrate with any of these natively, but the seam is intentional. See [Event Loop Integration](Event-Loop-Integration).
 
 ## How do I add a new transport (e.g. WebSocket)?
 
-Implement `ChannelInterface` for the I/O and (optionally) extend `AbstractServer` for the accept logic. The factory is closed for extension by design — call your concrete server directly. See [[Recipe Custom Channel]].
+Implement `ChannelInterface` for the I/O and (optionally) extend `AbstractServer` for the accept logic. The factory is closed for extension by design — call your concrete server directly. See [Recipe Custom Channel](Recipe-Custom-Channel).
 
 ## How is the test suite so fast?
 
@@ -122,6 +122,6 @@ A failing test or a `nc` transcript helps a lot.
 
 ## See also
 
-- **[[Migration Guide]]** — moving from 1.x.
-- **[[Architecture]]** — the underlying model.
-- **[[Testing Strategy]]** — write deterministic tests for your own server code.
+- **[Migration Guide](Migration-Guide)** — moving from 1.x.
+- **[Architecture](Architecture)** — the underlying model.
+- **[Testing Strategy](Testing-Strategy)** — write deterministic tests for your own server code.

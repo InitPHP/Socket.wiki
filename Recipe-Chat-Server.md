@@ -150,6 +150,6 @@ The server already evicts disconnected clients on the next loop iteration. To do
 
 ## See also
 
-- **[[Recipe Broadcast]]** — the dispatch patterns isolated.
-- **[[Connection and Channel]]** — what `setId()` / `getId()` actually do.
-- **[[Server Lifecycle]]** — `register()` / `broadcast()` semantics across states.
+- **[Recipe Broadcast](Recipe-Broadcast)** — the dispatch patterns isolated.
+- **[Connection and Channel](Connection-and-Channel)** — what `setId()` / `getId()` actually do.
+- **[Server Lifecycle](Server-Lifecycle)** — `register()` / `broadcast()` semantics across states.

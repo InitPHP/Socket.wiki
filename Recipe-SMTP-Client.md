@@ -98,6 +98,6 @@ For production mail handling, use a mail library that knows about AUTH, MIME, he
 
 ## See also
 
-- **[[Transport TLS]]** / **[[Transport SSL]]** — reference for the stream-backed clients.
-- **[[SSL Context Options]]** — every key `option()` accepts.
-- **[[Recipe Self Signed TLS]]** — local-loopback equivalent for testing.
+- **[Transport TLS](Transport-TLS)** / **[Transport SSL](Transport-SSL)** — reference for the stream-backed clients.
+- **[SSL Context Options](SSL-Context-Options)** — every key `option()` accepts.
+- **[Recipe Self Signed TLS](Recipe-Self-Signed-TLS)** — local-loopback equivalent for testing.

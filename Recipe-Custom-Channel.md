@@ -78,7 +78,7 @@ $conn->write("hi back\n");
 echo $channel->drainOutbound();   // "hi back\n"
 ```
 
-This is exactly how the package's [[Testing Strategy]] exercises broadcast and registry logic without binding any real ports.
+This is exactly how the package's [Testing Strategy](Testing-Strategy) exercises broadcast and registry logic without binding any real ports.
 
 ## Example: line-framing decorator
 
@@ -150,6 +150,6 @@ There is no `attachChannel()` on the server. The package owns the accept logic a
 
 ## See also
 
-- **[[Architecture]]** — where channels sit in the layering.
-- **[[Connection and Channel]]** — the existing `Tcp` / `Udp` / `Stream` channels.
-- **[[Testing Strategy]]** — fake channels in unit tests.
+- **[Architecture](Architecture)** — where channels sit in the layering.
+- **[Connection and Channel](Connection-and-Channel)** — the existing `Tcp` / `Udp` / `Stream` channels.
+- **[Testing Strategy](Testing-Strategy)** — fake channels in unit tests.

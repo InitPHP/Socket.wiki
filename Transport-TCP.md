@@ -6,7 +6,7 @@ Stream-oriented, reliable, in-order delivery. The default and most-tested transp
 
 - The protocol expects an ordered byte stream (HTTP-like, line-based, custom framing on top of length-prefixed records).
 - You need confirmation that bytes either arrived or the peer closed.
-- Encryption is **not** required at this layer. (Use [[Transport TLS]] for that.)
+- Encryption is **not** required at this layer. (Use [Transport TLS](Transport-TLS) for that.)
 
 ## Server
 
@@ -92,7 +92,7 @@ $server->listen();
 chmod('/var/run/myapp.sock', 0660);
 ```
 
-The `Domain` enum maps to `AF_INET` / `AF_INET6` / `AF_UNIX` internally; see [[Enums]].
+The `Domain` enum maps to `AF_INET` / `AF_INET6` / `AF_UNIX` internally; see [Enums](Enums).
 
 ## Common gotchas
 
@@ -127,7 +127,7 @@ Every one of these implements `SocketExceptionInterface` so a single catch can g
 
 ## See also
 
-- **[[Server Lifecycle]]** / **[[Client Lifecycle]]** — what the methods do across states.
-- **[[Connection and Channel]]** — what `$conn->read()` actually calls.
-- **[[Recipe Echo Server]]** — a runnable end-to-end example.
-- **[[Recipe Chat Server]]** — `register()` + `broadcast()` patterns.
+- **[Server Lifecycle](Server-Lifecycle)** / **[Client Lifecycle](Client-Lifecycle)** — what the methods do across states.
+- **[Connection and Channel](Connection-and-Channel)** — what `$conn->read()` actually calls.
+- **[Recipe Echo Server](Recipe-Echo-Server)** — a runnable end-to-end example.
+- **[Recipe Chat Server](Recipe-Chat-Server)** — `register()` + `broadcast()` patterns.

@@ -139,6 +139,6 @@ They are not — but the package's `UdpChannel` buffer holds bytes from every da
 
 ## See also
 
-- **[[Server Lifecycle]]** / **[[Client Lifecycle]]**
-- **[[Connection and Channel]]** — `UdpChannel` specifics.
-- **[[Recipe Broadcast]]** — UDP fan-out pattern.
+- **[Server Lifecycle](Server-Lifecycle)** / **[Client Lifecycle](Client-Lifecycle)**
+- **[Connection and Channel](Connection-and-Channel)** — `UdpChannel` specifics.
+- **[Recipe Broadcast](Recipe-Broadcast)** — UDP fan-out pattern.

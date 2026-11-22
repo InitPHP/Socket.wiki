@@ -139,6 +139,6 @@ If a system call returned a numeric errno, the format is `(errno) description`. 
 
 ## See also
 
-- **[[Server Lifecycle]]** — which methods throw which exception.
-- **[[Client Lifecycle]]** — symmetric story for clients.
-- **[[FAQ]]** — common error messages and what they mean.
+- **[Server Lifecycle](Server-Lifecycle)** — which methods throw which exception.
+- **[Client Lifecycle](Client-Lifecycle)** — symmetric story for clients.
+- **[FAQ](FAQ)** — common error messages and what they mean.

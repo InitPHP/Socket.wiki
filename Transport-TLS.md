@@ -32,7 +32,7 @@ At minimum the server needs a certificate plus its private key. The simplest set
 $server->option('local_cert', '/etc/myapp/server.pem');
 ```
 
-If the key is encrypted, set `passphrase`. If the key is in a separate file, use `local_pk` for the private-key path. See [[SSL Context Options]] for the full list.
+If the key is encrypted, set `passphrase`. If the key is in a separate file, use `local_pk` for the private-key path. See [SSL Context Options](SSL-Context-Options) for the full list.
 
 ### Fluent setters
 
@@ -89,7 +89,7 @@ $client->connect();                                // unencrypted at this point 
 $client->crypto(CryptoMethod::TLSv1_2);           // upgrade in place
 ```
 
-> **Note:** `Transport::TLS` opens a `tls://` URL which negotiates TLS at connect time. For a true `STARTTLS` flow (start unencrypted, upgrade later) you would open a TCP connection and toggle crypto afterwards — see [[Recipe SMTP Client]] for an implicit-TLS example, and the [PHP manual](https://www.php.net/manual/en/function.stream-socket-enable-crypto.php) for STARTTLS handling.
+> **Note:** `Transport::TLS` opens a `tls://` URL which negotiates TLS at connect time. For a true `STARTTLS` flow (start unencrypted, upgrade later) you would open a TCP connection and toggle crypto afterwards — see [Recipe SMTP Client](Recipe-SMTP-Client) for an implicit-TLS example, and the [PHP manual](https://www.php.net/manual/en/function.stream-socket-enable-crypto.php) for STARTTLS handling.
 
 `crypto(null)` disables crypto on a stream that previously had it enabled.
 
@@ -107,7 +107,7 @@ openssl req -x509 -newkey rsa:2048 -nodes -keyout key.pem -out cert.pem \
 cat cert.pem key.pem > server.pem
 ```
 
-The package's test suite generates them in pure PHP via `openssl_csr_new` / `openssl_csr_sign` — see [[Testing Strategy]] for a reusable snippet. For production, point `option('local_cert', ...)` at a real PEM bundle issued by your CA.
+The package's test suite generates them in pure PHP via `openssl_csr_new` / `openssl_csr_sign` — see [Testing Strategy](Testing-Strategy) for a reusable snippet. For production, point `option('local_cert', ...)` at a real PEM bundle issued by your CA.
 
 ## Common gotchas
 
@@ -141,7 +141,7 @@ OpenSSL 3.x rejects older signature algorithms by default. If you have a legacy 
 
 ## See also
 
-- **[[Transport SSL]]** — the `ssl://` scheme variant.
-- **[[SSL Context Options]]** — every key `option()` accepts.
-- **[[Recipe Self Signed TLS]]** — generate a cert, bind, connect end-to-end.
-- **[[Recipe SMTP Client]]** — implicit-TLS over `Transport::SSL` against Gmail.
+- **[Transport SSL](Transport-SSL)** — the `ssl://` scheme variant.
+- **[SSL Context Options](SSL-Context-Options)** — every key `option()` accepts.
+- **[Recipe Self Signed TLS](Recipe-Self-Signed-TLS)** — generate a cert, bind, connect end-to-end.
+- **[Recipe SMTP Client](Recipe-SMTP-Client)** — implicit-TLS over `Transport::SSL` against Gmail.

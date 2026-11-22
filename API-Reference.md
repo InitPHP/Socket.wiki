@@ -92,7 +92,7 @@ public function blocking(bool $mode = true): static;
 public function crypto(?CryptoMethod $method): static;
 ```
 
-`TLS` and `SSL` themselves carry no extra public surface — see [[Transport TLS]] / [[Transport SSL]].
+`TLS` and `SSL` themselves carry no extra public surface — see [Transport TLS](Transport-TLS) / [Transport SSL](Transport-SSL).
 
 ## Client contracts
 
@@ -188,7 +188,7 @@ Built-in implementations:
 
 ## Enums
 
-See [[Enums]] for the full reference.
+See [Enums](Enums) for the full reference.
 
 ```php
 InitPHP\Socket\Enum\Transport       // TCP, UDP, TLS, SSL
@@ -198,7 +198,7 @@ InitPHP\Socket\Enum\CryptoMethod    // SSLv2/3/23, ANY, TLS, TLSv1_0/1_1/1_2
 
 ## Exceptions
 
-See [[Exceptions]] for the full reference.
+See [Exceptions](Exceptions) for the full reference.
 
 ```php
 InitPHP\Socket\Exception\SocketExceptionInterface    // marker
@@ -210,5 +210,5 @@ InitPHP\Socket\Exception\SocketInvalidArgumentException  // \InvalidArgumentExce
 
 ## See also
 
-- **[[Architecture]]** — what each type does and why.
-- **[[Server Lifecycle]]** / **[[Client Lifecycle]]** — when to call each method.
+- **[Architecture](Architecture)** — what each type does and why.
+- **[Server Lifecycle](Server-Lifecycle)** / **[Client Lifecycle](Client-Lifecycle)** — when to call each method.

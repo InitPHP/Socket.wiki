@@ -6,12 +6,12 @@
 composer require initphp/socket
 ```
 
-The package follows [Semantic Versioning](https://semver.org/). The current major is **2.x**.
+The package follows [Semantic Versioning](https://semver.org/). The current major is **3.x**.
 
 ```json
 {
     "require": {
-        "initphp/socket": "^2.0"
+        "initphp/socket": "^3.0"
     }
 }
 ```
@@ -20,7 +20,7 @@ The package follows [Semantic Versioning](https://semver.org/). The current majo
 
 | Requirement | Version | Why |
 |---|---|---|
-| **PHP** | `^8.1` | The package uses enums, `readonly` promoted properties, intersection types and other 8.1+ features. |
+| **PHP** | `^8.2` | The package uses enums, `readonly` promoted properties, intersection types and other modern PHP features. |
 | **ext-sockets** | bundled in PHP | Backs the TCP and UDP transports (`socket_create`, `socket_bind`, …). |
 | **ext-openssl** | bundled in PHP | Powers the `tls://` and `ssl://` stream wrappers. |
 
@@ -52,5 +52,5 @@ If that prints the class name, your install is good. No socket was bound; the fa
 
 ## Next steps
 
-- Run the [[Quick Start]] for an end-to-end echo example.
-- Skim the [[Architecture]] page if you want to understand how the pieces fit together before reading the API.
+- Run the [Quick Start](Quick-Start) for an end-to-end echo example.
+- Skim the [Architecture](Architecture) page if you want to understand how the pieces fit together before reading the API.

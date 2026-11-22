@@ -118,10 +118,10 @@ while ($app->running) {
 }
 ```
 
-See [[Event Loop Integration]] for the details.
+See [Event Loop Integration](Event-Loop-Integration) for the details.
 
 ## Where to next
 
-- **[[Architecture]]** — the model.
-- **[[Server Lifecycle]]** — what `listen` / `live` / `tick` / `close` actually do.
-- **[[Recipe Chat Server]]** — a richer end-to-end example with `register()` and `broadcast()`.
+- **[Architecture](Architecture)** — the model.
+- **[Server Lifecycle](Server-Lifecycle)** — what `listen` / `live` / `tick` / `close` actually do.
+- **[Recipe Chat Server](Recipe-Chat-Server)** — a richer end-to-end example with `register()` and `broadcast()`.

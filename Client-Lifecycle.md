@@ -83,7 +83,7 @@ After `disconnect()`:
 
 ## TLS / SSL configuration
 
-The TLS / SSL clients add fluent setters that mirror the SSL stream context (see [[SSL Context Options]]):
+The TLS / SSL clients add fluent setters that mirror the SSL stream context (see [SSL Context Options](SSL-Context-Options)):
 
 ```php
 $client = Socket::client(Transport::TLS, 'example.com', 443, timeout: 5.0)
@@ -127,7 +127,7 @@ Calling `crypto()` **before** `connect()` throws `SocketException` (there is no 
 
 ## See also
 
-- **[[Server Lifecycle]]** — symmetric story for the accept side.
-- **[[Transport TCP]]** / **[[Transport UDP]]** — flag arguments on `read()` / `write()`.
-- **[[Transport TLS]]** — TLS handshake specifics.
-- **[[SSL Context Options]]** — every key `option()` accepts.
+- **[Server Lifecycle](Server-Lifecycle)** — symmetric story for the accept side.
+- **[Transport TCP](Transport-TCP)** / **[Transport UDP](Transport-UDP)** — flag arguments on `read()` / `write()`.
+- **[Transport TLS](Transport-TLS)** — TLS handshake specifics.
+- **[SSL Context Options](SSL-Context-Options)** — every key `option()` accepts.

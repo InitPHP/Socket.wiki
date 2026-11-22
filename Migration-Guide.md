@@ -8,9 +8,9 @@ This guide is a step-by-step upgrade. The public surface stays small, so the wor
 
 | Aspect | 1.x | 2.x |
 |---|---|---|
-| PHP | `>=7.4` | `^8.1` |
+| PHP | `>=7.4` | `^8.1` in 2.x; `^8.2` from 3.0.0 |
 | Required extensions | `ext-sockets` | `ext-sockets`, `ext-openssl` |
-| CI tested versions | n/a | 8.1, 8.2, 8.3 |
+| CI tested versions | n/a | 8.2, 8.3, 8.4, 8.5 |
 
 ## Factory
 
@@ -139,7 +139,7 @@ For `Domain::UNIX`, the constructor still demands `port >= 1`. Pass any non-zero
 
 ## Quick migration checklist
 
-1. Bump `php` to `^8.1` in your project's `composer.json`. Add `ext-openssl` if you don't already require it.
+1. Bump `php` to `^8.2` in your project's `composer.json`. Add `ext-openssl` if you don't already require it.
 2. Replace every `Socket::TCP` / `UDP` / `TLS` / `SSL` reference with the matching `Transport` enum case.
 3. Replace the third "argument" parameter on factory calls with `Domain::*` (TCP / UDP) or `timeout:` (TLS / SSL).
 4. Rename `connection()` → `listen()` (server) or `connect()` (client).
@@ -152,6 +152,6 @@ For `Domain::UNIX`, the constructor still demands `port >= 1`. Pass any non-zero
 
 ## See also
 
-- **[[Architecture]]** — the new layered design.
-- **[[Server Lifecycle]]** — `listen` / `live` / `tick` / `close` semantics.
-- **[[Connection and Channel]]** — the new per-accepted-client object.
+- **[Architecture](Architecture)** — the new layered design.
+- **[Server Lifecycle](Server-Lifecycle)** — `listen` / `live` / `tick` / `close` semantics.
+- **[Connection and Channel](Connection-and-Channel)** — the new per-accepted-client object.

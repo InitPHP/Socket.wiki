@@ -255,6 +255,6 @@ Overall: **≥ 90% line coverage**. The uncovered lines are mostly OS-call error
 
 ## See also
 
-- **[[Event Loop Integration]]** — `tick()` is what makes deterministic tests possible.
-- **[[Recipe Custom Channel]]** — fakes that look like real channels.
-- **[[Connection and Channel]]** — what a `ServerConnection` actually exposes to test code.
+- **[Event Loop Integration](Event-Loop-Integration)** — `tick()` is what makes deterministic tests possible.
+- **[Recipe Custom Channel](Recipe-Custom-Channel)** — fakes that look like real channels.
+- **[Connection and Channel](Connection-and-Channel)** — what a `ServerConnection` actually exposes to test code.

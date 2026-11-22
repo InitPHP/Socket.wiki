@@ -121,7 +121,7 @@ $client->disconnect();
 
 - The transport enum case (`TCP` vs `UDP`).
 - Read buffer size: 1 KiB is plenty for ad-hoc TCP framing; UDP needs to be big enough for one whole datagram (`UdpChannel::MAX_DATAGRAM = 65535`).
-- UDP has no half-close and no notion of disconnection on the server side. If a client stops talking, the server still keeps its `UdpChannel`. Evict idle peers with an application-level TTL — see [[Transport UDP]].
+- UDP has no half-close and no notion of disconnection on the server side. If a client stops talking, the server still keeps its `UdpChannel`. Evict idle peers with an application-level TTL — see [Transport UDP](Transport-UDP).
 
 ## What stays the same
 
@@ -131,6 +131,6 @@ $client->disconnect();
 
 ## See also
 
-- **[[Transport TCP]]** / **[[Transport UDP]]** — transport-specific details.
-- **[[Recipe Broadcast]]** — fan out a message to multiple peers.
-- **[[Event Loop Integration]]** — drive the same server from `tick()` instead of `live()`.
+- **[Transport TCP](Transport-TCP)** / **[Transport UDP](Transport-UDP)** — transport-specific details.
+- **[Recipe Broadcast](Recipe-Broadcast)** — fan out a message to multiple peers.
+- **[Event Loop Integration](Event-Loop-Integration)** — drive the same server from `tick()` instead of `live()`.

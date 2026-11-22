@@ -118,7 +118,7 @@ If a key is not listed above, it still works — `option()` is a pass-through. A
 
 ## See also
 
-- **[[Transport TLS]]** — `tls://` scheme details.
-- **[[Transport SSL]]** — `ssl://` scheme details (same options, different defaults).
-- **[[Enums]]** — `CryptoMethod`.
+- **[Transport TLS](Transport-TLS)** — `tls://` scheme details.
+- **[Transport SSL](Transport-SSL)** — `ssl://` scheme details (same options, different defaults).
+- **[Enums](Enums)** — `CryptoMethod`.
 - [PHP manual: SSL context options](https://www.php.net/manual/en/context.ssl.php)

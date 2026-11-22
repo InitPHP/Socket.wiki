@@ -68,7 +68,7 @@ $server->live(function ($srv, $conn) {
 });
 ```
 
-`getClients()` returns a map keyed by registered id (string) **or** the server's internal numeric key for clients that never registered. See [[Connection and Channel]] for the identity contract.
+`getClients()` returns a map keyed by registered id (string) **or** the server's internal numeric key for clients that never registered. See [Connection and Channel](Connection-and-Channel) for the identity contract.
 
 ## UDP broadcasting
 
@@ -98,6 +98,6 @@ $server->live(function ($srv, $conn) {
 
 ## See also
 
-- **[[Recipe Chat Server]]** — broadcast in a richer protocol context.
-- **[[Server Lifecycle]]** — when `broadcast()` is a no-op (before `listen()`, after `close()`).
-- **[[Connection and Channel]]** — identity and the `clientIdMap`.
+- **[Recipe Chat Server](Recipe-Chat-Server)** — broadcast in a richer protocol context.
+- **[Server Lifecycle](Server-Lifecycle)** — when `broadcast()` is a no-op (before `listen()`, after `close()`).
+- **[Connection and Channel](Connection-and-Channel)** — identity and the `clientIdMap`.
